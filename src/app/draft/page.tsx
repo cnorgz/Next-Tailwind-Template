@@ -5,6 +5,8 @@ import clsx from "clsx";
 import { draftSteps, type DraftStep, type StepId } from "./steps";
 import { ProjectProvider } from "@/lib/store";
 import { ArchetypePicker } from "@/modules/archetype/Picker";
+import { SortAndGroup } from "@/modules/ia/SortAndGroup";
+import NavigationTreeEditor from "@/modules/ia/Tree";
 
 const helpCopy: Record<StepId, string> = {
   archetype: "Select a website archetype to seed the sitemap, page types, and reusable content.",
@@ -67,6 +69,7 @@ const StepHelpPanel = ({ activeStepId }: { activeStepId: StepId }) => (
 
 function DraftPageInner() {
   const [activeStepId, setActiveStepId] = useState<StepId>(draftSteps[0]!.id);
+  const [iaView, setIaView] = useState<"group" | "tree">("group");
   const activeStep = useMemo<DraftStep>(() => {
     return draftSteps.find(step => step.id === activeStepId) ?? draftSteps[0]!;
   }, [activeStepId]);
@@ -99,6 +102,36 @@ function DraftPageInner() {
         <main className="flex-1" aria-label="Draft workspace">
           {activeStep.id === "archetype" ? (
             <ArchetypePicker />
+          ) : activeStep.id === "ia" ? (
+            <div className="space-y-4">
+              <div className="flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  onClick={() => setIaView("group")}
+                  className={clsx(
+                    "rounded-md border px-3 py-2 text-sm font-medium",
+                    iaView === "group"
+                      ? "border-blue-500 bg-blue-50 text-blue-700"
+                      : "border-slate-200 bg-white text-slate-600 hover:border-slate-300"
+                  )}
+                >
+                  Card sort
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setIaView("tree")}
+                  className={clsx(
+                    "rounded-md border px-3 py-2 text-sm font-medium",
+                    iaView === "tree"
+                      ? "border-blue-500 bg-blue-50 text-blue-700"
+                      : "border-slate-200 bg-white text-slate-600 hover:border-slate-300"
+                  )}
+                >
+                  Navigation tree
+                </button>
+              </div>
+              {iaView === "group" ? <SortAndGroup /> : <NavigationTreeEditor />}
+            </div>
           ) : (
             <StepPlaceholder step={activeStep} />
           )}

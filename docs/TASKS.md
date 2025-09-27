@@ -2,12 +2,12 @@
 
 ## Now
 
-1. Implement IA Sort & Group workspace (M3) with drag interactions and group management.
-   - Acceptance: Cards move between groups, promote to nav, and state persists.
-2. Build IA tree editor + Mermaid preview (M3) to reorder navigation and visualize sitemap.
-   - Acceptance: Tree edits update slugs/urlMap and Mermaid diagram matches structure.
-3. Outline Content Modeling editor scaffolding (M4) for upcoming field management.
-   - Acceptance: Page type list + placeholder editor ready for detailed inputs in next milestone.
+1. Build Content Modeling editor scaffolding (M4) for page type field management.
+   - Acceptance: Page type list renders with placeholder editors ready for field configs.
+2. Design Visual Direction workspace (M5) with style tiles and collage placeholders.
+   - Acceptance: Palette/font inputs and collage grid persist selections.
+3. Prepare Wireframes module (M6) with section stencil ordering per page.
+   - Acceptance: Section list renders with Sortable integration ready for saving recipes.
 
 ## Backlog
 
@@ -26,6 +26,7 @@
 
 - M1 Shell & Store — Scaffolded `/draft` shell, canonical schema, context store with persistence, and smoke tests.
 - M2 Archetype Picker — Added presets with IA/page type seeding, selection state, and persistence coverage.
+- M3 IA Tools — Delivered card sort, tree editor, slug safeguards, and live Mermaid preview.
 
 ## Blocked / Decisions Needed
 
