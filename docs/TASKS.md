@@ -2,10 +2,10 @@
 
 ## Now
 
-1. Deliver Archetype Picker (M2) with presets that seed IA, page types, and reusable content.
-   - Acceptance: Selecting a card updates archetype and seeds navigation/content in store + persistence.
-2. Implement IA tooling foundation (M3) — Sort & Group UI, Tree editor, Mermaid sitemap helper.
-   - Acceptance: Drag interactions reshape navigation and Mermaid preview reflects structure.
+1. Implement IA Sort & Group workspace (M3) with drag interactions and group management.
+   - Acceptance: Cards move between groups, promote to nav, and state persists.
+2. Build IA tree editor + Mermaid preview (M3) to reorder navigation and visualize sitemap.
+   - Acceptance: Tree edits update slugs/urlMap and Mermaid diagram matches structure.
 3. Outline Content Modeling editor scaffolding (M4) for upcoming field management.
    - Acceptance: Page type list + placeholder editor ready for detailed inputs in next milestone.
 
@@ -25,6 +25,7 @@
 ## Done
 
 - M1 Shell & Store — Scaffolded `/draft` shell, canonical schema, context store with persistence, and smoke tests.
+- M2 Archetype Picker — Added presets with IA/page type seeding, selection state, and persistence coverage.
 
 ## Blocked / Decisions Needed
 

@@ -4,6 +4,7 @@ import React, { useMemo, useState } from "react";
 import clsx from "clsx";
 import { draftSteps, type DraftStep, type StepId } from "./steps";
 import { ProjectProvider } from "@/lib/store";
+import { ArchetypePicker } from "@/modules/archetype/Picker";
 
 const helpCopy: Record<StepId, string> = {
   archetype: "Select a website archetype to seed the sitemap, page types, and reusable content.",
@@ -96,7 +97,11 @@ function DraftPageInner() {
           <StepsNavigation activeStepId={activeStepId} onSelect={setActiveStepId} />
         </div>
         <main className="flex-1" aria-label="Draft workspace">
-          <StepPlaceholder step={activeStep} />
+          {activeStep.id === "archetype" ? (
+            <ArchetypePicker />
+          ) : (
+            <StepPlaceholder step={activeStep} />
+          )}
         </main>
         <div className="w-72 shrink-0">
           <StepHelpPanel activeStepId={activeStepId} />
