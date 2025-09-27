@@ -119,3 +119,7 @@
 - `Template_archive/README.md`: Next.js + Tailwind Template _Archive reference: this folder now reuses the root workspace dependencies; its standalone was removed to avoid duplicate manifests._ **AI-powered development experience** … | Headings: # Next.js + Tailwind Template / ## 🚀 **5-Minute Start** / # Install and setup
 - `Template_archive/TEMPLATE_FILE_TREE.md`: Next.js Tailwind Template - Complete File Tree 📁 Root Structure 📁 Source Code Structure (src/) 📁 Node Modules Major Folders (300+ total) 📊 Summary - **Total Project Files**: ~50 essential files - … | Headings: # Next.js Tailwind Template - Complete File Tree / ## 📁 Root Structure / ## 📁 Source Code Structure (src/)
 - `TEMPLATE_FILE_TREE.md`: Next.js Tailwind Template - Complete File Tree 📁 Root Structure 📁 Source Code Structure (src/) 📁 Node Modules Major Folders (300+ total) 📊 Summary - **Total Project Files**: ~50 essential files - … | Headings: # Next.js Tailwind Template - Complete File Tree / ## 📁 Root Structure / ## 📁 Source Code Structure (src/)
+
+---
+
+**Cleanup applied**: moved IGNORE set to docs/archive, updated AGENTS.md ignore patterns, refreshed README, added docs/INDEX.md.

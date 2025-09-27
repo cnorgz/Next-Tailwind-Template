@@ -229,14 +229,20 @@ export const zProject = z.object({
 
 ## Ignore / Stay Out Of
 
-## Files/Paths to ignore (preliminary)
+## Files/Paths to ignore (final)
 
 - node_modules/\*\*
 - .next/\*\*
 - .git/\*\*
-- public/fonts/\*\*
 - coverage/\*\*
-- docs/ai-agents/\*\* # will refine after 20-file review
+- public/fonts/\*\*
+- docs/archive/\*\*
+- Template_archive/\*\*
+- .internal/\*\*
+- docs/ai-agents/\*\*
+- docs/AI_PROMPTING_EXAMPLES.md
+- AI_GUIDANCE_OPTIMIZATION_PLAN.md
+- REFINEMENT_PLAN_TRACKING.md
 
 - Do not touch billing, auth, analytics, external APIs. No cookies. No server DB.
 - Do not refactor unrelated parts of the template.
