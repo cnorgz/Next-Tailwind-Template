@@ -2,12 +2,12 @@
 
 ## Now
 
-1. Scaffold the `/draft` three-pane shell (Steps/Canvas/Details) with a disabled Export control.
-   - Acceptance: Shell renders in Next.js dev, navigation list visible, Export button disabled.
-2. Implement `src/lib/store.ts` context + reducer with localStorage persistence.
-   - Acceptance: State initializes from schema defaults and persists to `draft_project_v1` after edits.
-3. Add initial shell/store tests.
-   - Acceptance: Jest suite covers shell render and store initialization/persistence paths.
+1. Deliver Archetype Picker (M2) with presets that seed IA, page types, and reusable content.
+   - Acceptance: Selecting a card updates archetype and seeds navigation/content in store + persistence.
+2. Implement IA tooling foundation (M3) — Sort & Group UI, Tree editor, Mermaid sitemap helper.
+   - Acceptance: Drag interactions reshape navigation and Mermaid preview reflects structure.
+3. Outline Content Modeling editor scaffolding (M4) for upcoming field management.
+   - Acceptance: Page type list + placeholder editor ready for detailed inputs in next milestone.
 
 ## Backlog
 
@@ -24,7 +24,7 @@
 
 ## Done
 
-- _(empty)_
+- M1 Shell & Store — Scaffolded `/draft` shell, canonical schema, context store with persistence, and smoke tests.
 
 ## Blocked / Decisions Needed
 
