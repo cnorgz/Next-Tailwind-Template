@@ -131,7 +131,7 @@ async function collectMarkdown(dir: string): Promise<string[]> {
 function extractTitle(lines: string[], filename: string): string {
   for (const line of lines) {
     const match = /^#\s+(.+)/.exec(line.trim());
-    if (match) {
+    if (match && typeof match[1] === "string") {
       return match[1].trim();
     }
   }
@@ -142,7 +142,7 @@ function extractHeadings(lines: string[]): string[] {
   const headings: string[] = [];
   for (const line of lines) {
     const match = /^(#{1,6})\s+(.+)/.exec(line.trim());
-    if (match) {
+    if (match && typeof match[1] === "string" && typeof match[2] === "string") {
       headings.push(`${match[1]} ${match[2].trim()}`);
       if (headings.length === 3) break;
     }

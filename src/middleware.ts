@@ -31,7 +31,10 @@ function getClientIP(request: NextRequest): string {
   const realIP = request.headers.get("x-real-ip");
 
   if (forwarded) {
-    return forwarded.split(",")[0].trim();
+    const forwardedIP = forwarded.split(",")[0]?.trim();
+    if (forwardedIP) {
+      return forwardedIP;
+    }
   }
 
   if (realIP) {

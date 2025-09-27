@@ -18,7 +18,10 @@
     "lighthouse": "lhci collect --upload.target=filesystem --upload.outputDir=./lighthouse-reports",
     "perf:audit": "npm run build && npm run lighthouse",
     "perf:check": "./scripts/quality/check-bundle-size.sh",
-    "md:triage": "TS_NODE_COMPILER_OPTIONS='{\"module\":\"CommonJS\"}' node -r ts-node/register scripts/md-triage.ts"
+    "md:triage": "TS_NODE_COMPILER_OPTIONS='{\"module\":\"CommonJS\"}' node -r ts-node/register scripts/md-triage.ts",
+    "typecheck": "tsc --noEmit",
+    "validate": "npm run lint && npm run typecheck && npm test -s",
+    "doctor": "node scripts/doctor.js"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.1.1",
@@ -85,7 +88,12 @@
     "npm": ">=9.0.0"
   },
   "lint-staged": {
-    "*.{js,jsx,ts,tsx}": [
+    "*.{ts,tsx}": [
+      "eslint --fix",
+      "prettier --write",
+      "sh -c 'npm run validate'"
+    ],
+    "*.{js,jsx}": [
       "eslint --fix",
       "prettier --write"
     ],
