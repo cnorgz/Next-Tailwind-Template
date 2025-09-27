@@ -17,7 +17,8 @@
     "bundle:analyze": "npm run analyze && echo 'Bundle analysis report generated at .next/analyze/'",
     "lighthouse": "lhci collect --upload.target=filesystem --upload.outputDir=./lighthouse-reports",
     "perf:audit": "npm run build && npm run lighthouse",
-    "perf:check": "./scripts/quality/check-bundle-size.sh"
+    "perf:check": "./scripts/quality/check-bundle-size.sh",
+    "md:triage": "TS_NODE_COMPILER_OPTIONS='{\"module\":\"CommonJS\"}' node -r ts-node/register scripts/md-triage.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.1.1",
@@ -76,6 +77,7 @@
     "prettier": "^3.5.3",
     "tailwindcss": "^3.4.17",
     "ts-morph": "^26.0.0",
+    "ts-node": "^10.9.2",
     "typescript": "^5"
   },
   "engines": {
